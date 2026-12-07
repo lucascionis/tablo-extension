@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#f8f7f3">
   <title>Tablo — Le tue schede, sul tavolo</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
-  <link rel="stylesheet" href="site.css">
-  <script src="demo.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=2">
+  <script src="demo.js?v=2" defer></script>
 </head>
 <body>
   <header class="top wrap">
@@ -26,27 +26,73 @@
         <p>Tablo trasforma la Nuova scheda di Chrome in uno spazio di lavoro per tutte le schede che hai aperto.</p>
         <div class="hero-actions">
           <a class="primary" href="#chrome">Tablo per Chrome <span aria-hidden="true">↗</span></a>
-          <a class="subtle" href="#demo">Prova la demo <span aria-hidden="true">↓</span></a>
+          <a class="subtle" id="try-demo" href="#demo">Prova la demo <span aria-hidden="true">▸</span></a>
         </div>
       </div>
       <div class="demo" id="demo" data-view="workspace">
+        <div class="browser-bar">
+          <div class="browser-tabs" aria-hidden="true">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <div class="browser-tab"><img src="assets/icon.png" width="16" height="16" alt="">Nuova scheda</div>
+            <span class="browser-demo-label">Demo</span>
+          </div>
+          <div class="browser-toolbar">
+            <div class="browser-address">
+              <span class="address-icon" aria-hidden="true"></span>
+              <span class="address-label" aria-hidden="true">URL</span>
+              <span class="address-value" role="status" aria-atomic="true">chrome://newtab</span>
+            </div>
+          </div>
+        </div>
         <div class="demo-head">
           <div class="demo-name"><img src="assets/icon.png" width="22" height="22" alt="">tablo</div>
           <div class="demo-actions" role="group" aria-label="Vista della demo">
             <button type="button" data-action="workspace" aria-pressed="true">Spazio</button>
-            <button type="button" data-action="groups" aria-pressed="false">Gruppi</button>
             <button type="button" data-action="saved" aria-pressed="false">Salvate</button>
           </div>
         </div>
-        <div class="board" aria-hidden="true">
-          <div class="tab-card archive"><span>studio.test</span><strong>Archivio progetto</strong></div>
-          <div class="tab-card notes"><span>studio.test</span><strong>Note di ricerca</strong></div>
-          <div class="tab-card guide"><span>design.test</span><strong>Guida componenti</strong></div>
-          <div class="tab-card reading"><span>letture.test</span><strong>Lista di lettura</strong></div>
-          <div class="tab-card trips"><span>mappe.test</span><strong>Idee per il weekend</strong></div>
-          <div class="tab-card access"><span>design.test</span><strong>Checklist accessibilità</strong></div>
+        <div class="board" role="group" aria-label="Schede di esempio">
+          <article class="tab-card archive">
+            <button type="button" class="card-link" aria-pressed="false">
+              <strong>Archivio progetto</strong><span class="example-url">studio.test/<wbr>archivio</span>
+            </button>
+            <button type="button" class="bookmark" aria-label="Salva la pagina · Archivio progetto"></button>
+          </article>
+          <article class="tab-card notes">
+            <button type="button" class="card-link" aria-pressed="false">
+              <strong>Note di ricerca</strong><span class="example-url">studio.test/<wbr>ricerca</span>
+            </button>
+            <button type="button" class="bookmark" aria-label="Salva la pagina · Note di ricerca"></button>
+          </article>
+          <article class="tab-card guide" data-saved>
+            <button type="button" class="card-link" aria-pressed="false">
+              <strong>Guida componenti</strong><span class="example-url">design.test/<wbr>guida</span>
+            </button>
+            <button type="button" class="bookmark" aria-label="Pagina già salvata · Guida componenti" aria-disabled="true"></button>
+          </article>
+          <article class="tab-card reading" data-saved>
+            <button type="button" class="card-link" aria-pressed="false">
+              <strong>Lista di lettura</strong><span class="example-url">letture.test/<wbr>lista</span>
+            </button>
+            <button type="button" class="bookmark" aria-label="Pagina già salvata · Lista di lettura" aria-disabled="true"></button>
+          </article>
+          <article class="tab-card trips">
+            <button type="button" class="card-link" aria-pressed="false">
+              <strong>Idee per il weekend</strong><span class="example-url">mappe.test/<wbr>weekend</span>
+            </button>
+            <button type="button" class="bookmark" aria-label="Salva la pagina · Idee per il weekend"></button>
+          </article>
+          <article class="tab-card access">
+            <button type="button" class="card-link" aria-pressed="false">
+              <strong>Checklist accessibilità</strong><span class="example-url">design.test/<wbr>checklist</span>
+            </button>
+            <button type="button" class="bookmark" aria-label="Salva la pagina · Checklist accessibilità"></button>
+          </article>
         </div>
-        <p class="demo-caption" aria-live="polite">Sei schede di esempio, anche da finestre diverse.</p>
+        <div class="demo-footer">
+          <p class="demo-caption" aria-live="polite">Tocca una scheda per vederne l’URL o usa il segnalibro per salvarla.</p>
+          <button type="button" class="group-toggle" data-action="groups" aria-pressed="false">Raggruppa per sito</button>
+        </div>
       </div>
     </section>
     <section class="features wrap" id="funzioni" aria-labelledby="features-title">
