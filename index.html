@@ -1,11 +1,79 @@
 <!doctype html>
 <html lang="it">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tablo</title>
-<main>
-  <h1>Tablo</h1>
-  <p>Uno spazio per le tue schede nella pagina Nuova scheda di Chrome.</p>
-  <p><a href="privacy.html">Informativa sulla privacy</a></p>
-</main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tablo trasforma la pagina Nuova scheda di Chrome in uno spazio di lavoro per le tue schede.">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Tablo — Le tue schede, sul tavolo</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="wordmark" href="./"><img src="assets/icon.png" width="35" height="35" alt="">tablo</a>
+    <nav aria-label="Principale">
+      <a href="#funzioni">Funzionalità</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <a class="header-cta" href="#chrome">Per Chrome <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <h1 id="title">Le tue schede,<br><em>sul tavolo.</em></h1>
+        <p>Tablo trasforma la Nuova scheda di Chrome in uno spazio di lavoro per tutte le schede che hai aperto.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#chrome">Tablo per Chrome <span aria-hidden="true">↗</span></a>
+          <a class="subtle" href="#demo">Prova la demo <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="demo" id="demo" data-view="workspace">
+        <div class="demo-head">
+          <div class="demo-name"><img src="assets/icon.png" width="22" height="22" alt="">tablo</div>
+          <div class="demo-actions" role="group" aria-label="Vista della demo">
+            <button type="button" data-action="workspace" aria-pressed="true">Spazio</button>
+            <button type="button" data-action="groups" aria-pressed="false">Gruppi</button>
+            <button type="button" data-action="saved" aria-pressed="false">Salvate</button>
+          </div>
+        </div>
+        <div class="board" aria-hidden="true">
+          <div class="tab-card archive"><span>studio.test</span><strong>Archivio progetto</strong></div>
+          <div class="tab-card notes"><span>studio.test</span><strong>Note di ricerca</strong></div>
+          <div class="tab-card guide"><span>design.test</span><strong>Guida componenti</strong></div>
+          <div class="tab-card reading"><span>letture.test</span><strong>Lista di lettura</strong></div>
+          <div class="tab-card trips"><span>mappe.test</span><strong>Idee per il weekend</strong></div>
+          <div class="tab-card access"><span>design.test</span><strong>Checklist accessibilità</strong></div>
+        </div>
+        <p class="demo-caption" aria-live="polite">Sei schede di esempio, anche da finestre diverse.</p>
+      </div>
+    </section>
+    <section class="features wrap" id="funzioni" aria-labelledby="features-title">
+      <div class="features-intro">
+        <h2 id="features-title">Ritrova il filo.</h2>
+        <p>Passa da una ricerca, un progetto o una lettura all’altra senza perdere di vista quello che hai già aperto.</p>
+      </div>
+      <dl class="feature-list">
+        <div><dt>Disponi le schede come vuoi</dt><dd>Spostale sul tavolo, allineale in griglia o riducile al titolo. Filtra per titolo o indirizzo e torna alla scheda con un clic.</dd></div>
+        <div><dt>Riunisci le schede dello stesso sito</dt><dd>Raccoglile in pile per dominio e sfogliale dal tavolo. Funziona anche con le schede aperte in altre finestre.</dd></div>
+        <div><dt>Metti da parte le pagine utili</dt><dd>Salva una pagina prima di chiuderla, poi ritrovala in Salvate. Tieni i siti che usi spesso accanto alla barra di ricerca.</dd></div>
+      </dl>
+    </section>
+    <section class="screens wrap" aria-label="Schermate di Tablo">
+      <figure><img src="assets/workspace.png" width="1280" height="800" loading="lazy" alt="Lo spazio di lavoro di Tablo con sei schede separate su una griglia."><figcaption>Lo spazio di lavoro</figcaption></figure>
+      <figure><img src="assets/groups.png" width="1280" height="800" loading="lazy" alt="Le schede di due siti raggruppate in pile nello spazio di lavoro di Tablo."><figcaption>Le pile per dominio</figcaption></figure>
+    </section>
+    <section class="get wrap" id="chrome" aria-labelledby="get-title">
+      <div class="get-inner">
+        <div><h2 id="get-title">Tablo per Chrome</h2><p>Gratis, senza account, pubblicità o strumenti di analisi. Interfaccia in italiano e inglese.</p></div>
+        <p class="store-status">In arrivo sul Chrome Web Store.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="foot wrap">
+    <p>Made with Codex 🤖 and ❤️</p>
+    <a href="privacy.html">Informativa sulla privacy</a>
+  </footer>
+</body>
 </html>
