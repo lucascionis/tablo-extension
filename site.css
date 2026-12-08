@@ -118,7 +118,7 @@ h2 { font-size: clamp(2.45rem, 4.7vw, 4.4rem); line-height: 1.02; text-wrap: bal
 .get { margin-block: clamp(3.75rem, 7vw, 7rem) 2rem; }
 .get-inner { display: flex; justify-content: space-between; align-items: end; gap: 1.3rem 2rem; padding: clamp(1.45rem, 4vw, 3.1rem); border-radius: .9rem; background: var(--lavender); }
 .get p { margin-top: .5rem; }
-.store-status { color: #493795; font-weight: 650; }
+.store-link { flex: none; text-decoration: none; }
 .foot { padding-block: 0 1.6rem; color: var(--muted); font-size: .83rem; }
 
 @media (max-width: 54rem) {
